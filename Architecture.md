@@ -1,4 +1,3 @@
-# Architecture
 Library is built on top of Apple's CoreBluetooth.
 It has multiple components, that should be familiar to you:
 
