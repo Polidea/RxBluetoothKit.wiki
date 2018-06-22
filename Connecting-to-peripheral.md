@@ -33,6 +33,6 @@ manager.observeState()
 ```
 
 With just 8 lines of code it:
-- waited for *.poweredOn* state
+- waited for **.poweredOn** state
 - started scanning after it receives it
 - connected to first scanned peripheral
