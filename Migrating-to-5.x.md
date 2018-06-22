@@ -1,5 +1,5 @@
 
-# Guide for migrating to `RxBluetothKit` 5
+Guide for migrating to `RxBluetothKit` 5
 
 ### What has changed?
 
